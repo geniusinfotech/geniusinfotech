@@ -5,11 +5,11 @@
 <p align="center">
   <a href="https://codespire.in/"><img src="https://img.shields.io/badge/Codespire%20Technologies-2563eb?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Codespire Technologies website" /></a>
   <a href="mailto:satyamnavdiya@gmail.com"><img src="https://img.shields.io/badge/Email%20Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email Satyam" /></a>
-  <a href="https://github.com/satyamnavdiya?tab=repositories"><img src="https://img.shields.io/badge/My%20Repositories-181717?style=for-the-badge&logo=github&logoColor=white" alt="Satyam's GitHub repositories" /></a>
+  <a href="https://github.com/geniusinfotech?tab=repositories"><img src="https://img.shields.io/badge/My%20Repositories-181717?style=for-the-badge&logo=github&logoColor=white" alt="Satyam's GitHub repositories" /></a>
 </p>
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=satyamnavdiya&label=Profile%20Views&color=2563eb&style=flat-square" alt="Profile views" />
+  <img src="https://komarev.com/ghpvc/?username=geniusinfotech&label=Profile%20Views&color=2563eb&style=flat-square" alt="Profile views" />
 </p>
 
 ## 👋 About Me
@@ -62,8 +62,8 @@ I'm a Full Stack Web Developer at **[Codespire Technologies](https://codespire.i
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/satyamnavdiya/satyamnavdiya/profile-animations/pacman-contribution-graph-dark.svg" />
-    <img width="100%" src="https://raw.githubusercontent.com/satyamnavdiya/satyamnavdiya/profile-animations/pacman-contribution-graph.svg" alt="Pac-Man eating Satyam's GitHub contributions" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/geniusinfotech/geniusinfotech/profile-animations/pacman-contribution-graph-dark.svg" />
+    <img width="100%" src="https://raw.githubusercontent.com/geniusinfotech/geniusinfotech/profile-animations/pacman-contribution-graph.svg" alt="Pac-Man eating Satyam's GitHub contributions" />
   </picture>
 </p>
 
@@ -71,15 +71,15 @@ I'm a Full Stack Web Developer at **[Codespire Technologies](https://codespire.i
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/satyamnavdiya/satyamnavdiya/profile-animations/profile-night-rainbow.svg" />
-    <img width="100%" src="https://raw.githubusercontent.com/satyamnavdiya/satyamnavdiya/profile-animations/profile-season-animate.svg" alt="3D chart of Satyam's GitHub contributions and languages" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/geniusinfotech/geniusinfotech/profile-animations/profile-night-rainbow.svg" />
+    <img width="100%" src="https://raw.githubusercontent.com/geniusinfotech/geniusinfotech/profile-animations/profile-season-animate.svg" alt="3D chart of Satyam's GitHub contributions and languages" />
   </picture>
 </p>
 
 ## 🔥 GitHub Streak
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com/?user=satyamnavdiya&theme=tokyonight&hide_border=true" alt="Satyam's GitHub contribution streak" />
+  <img src="https://streak-stats.demolab.com/?user=geniusinfotech&theme=tokyonight&hide_border=true" alt="Satyam's GitHub contribution streak" />
 </p>
 
 <p align="center">
@@ -88,7 +88,7 @@ I'm a Full Stack Web Developer at **[Codespire Technologies](https://codespire.i
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/satyamnavdiya/satyamnavdiya/profile-animations/snake-contribution-graph-dark.svg" />
-    <img width="100%" src="https://raw.githubusercontent.com/satyamnavdiya/satyamnavdiya/profile-animations/snake-contribution-graph.svg" alt="Snake eating Satyam's GitHub contributions" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/geniusinfotech/geniusinfotech/profile-animations/snake-contribution-graph-dark.svg" />
+    <img width="100%" src="https://raw.githubusercontent.com/geniusinfotech/geniusinfotech/profile-animations/snake-contribution-graph.svg" alt="Snake eating Satyam's GitHub contributions" />
   </picture>
 </p>
