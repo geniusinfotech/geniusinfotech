@@ -1,11 +1,5 @@
 <p align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?section=header&type=waving&height=220&color=0:0f172a,50:2563eb,100:06b6d4&text=Satyam%20Navdiya&fontColor=ffffff&fontSize=54&fontAlignY=36&desc=Full%20Stack%20Web%20Developer&descSize=20&descAlignY=56&animation=fadeIn" alt="Satyam Navdiya, Full Stack Web Developer" />
-</p>
-
-<p align="center">
-  <a href="https://codespire.in/">
-    <img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&weight=600&size=22&duration=3000&pause=900&color=3B82F6&center=true&vCenter=true&width=640&height=50&lines=Websites+that+load+fast+and+look+sharp;Custom+ERP+systems+and+dashboards;CMS+and+e-commerce+platforms;Next.js+on+the+front%2C+NestJS+on+the+back" alt="Websites, custom ERP systems, CMS and e-commerce platforms, built with Next.js and NestJS" />
-  </a>
+  <img width="100%" src="./assets/hero.svg" alt="Satyam Navdiya, Full Stack Web Developer in Surat, India" />
 </p>
 
 <p align="center">
@@ -64,6 +58,24 @@ I'm a Full Stack Web Developer at **[Codespire Technologies](https://codespire.i
   <img src="https://img.shields.io/badge/GSAP-0AE448?style=for-the-badge" alt="GSAP" />
 </p>
 
+## 🎮 My Contributions as Pac-Man
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/satyamnavdiya/satyamnavdiya/profile-animations/pacman-contribution-graph-dark.svg" />
+    <img width="100%" src="https://raw.githubusercontent.com/satyamnavdiya/satyamnavdiya/profile-animations/pacman-contribution-graph.svg" alt="Pac-Man eating Satyam's GitHub contributions" />
+  </picture>
+</p>
+
+## 🏙️ A Year of Code in 3D
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/satyamnavdiya/satyamnavdiya/profile-animations/profile-night-rainbow.svg" />
+    <img width="100%" src="https://raw.githubusercontent.com/satyamnavdiya/satyamnavdiya/profile-animations/profile-season-animate.svg" alt="3D chart of Satyam's GitHub contributions and languages" />
+  </picture>
+</p>
+
 ## 🔥 GitHub Streak
 
 <p align="center">
@@ -75,5 +87,8 @@ I'm a Full Stack Web Developer at **[Codespire Technologies](https://codespire.i
 </p>
 
 <p align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?section=footer&type=waving&height=120&color=0:06b6d4,50:2563eb,100:0f172a" alt="" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/satyamnavdiya/satyamnavdiya/profile-animations/snake-contribution-graph-dark.svg" />
+    <img width="100%" src="https://raw.githubusercontent.com/satyamnavdiya/satyamnavdiya/profile-animations/snake-contribution-graph.svg" alt="Snake eating Satyam's GitHub contributions" />
+  </picture>
 </p>
